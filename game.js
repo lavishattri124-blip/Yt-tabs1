@@ -47,8 +47,6 @@ function createPlayer(id, number) {
   const title = document.createElement("p");
   title.textContent = "SCREEN " + number;
 
-  const play = document.createElement("button");
-  play.textContent = "▶ PLAY VIDEO";
 
   play.style.width = "100%";
   play.style.marginBottom = "5px";
@@ -71,7 +69,6 @@ function createPlayer(id, number) {
     iframe.allowFullscreen = true;
 
     container.appendChild(iframe);
-    play.textContent = "PLAYER LOADED";
   });
 
   card.appendChild(title);
